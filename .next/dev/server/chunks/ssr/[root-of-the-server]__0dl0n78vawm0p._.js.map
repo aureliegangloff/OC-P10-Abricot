@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///Users/aurelie/Documents/Formation%20De%CC%81veloppeur%20JS%20React%20OC/Projets/10.%20De%CC%81veloppez%20un%20SaaS%20de%20gestion%20de%20ta%CC%82ches%20booste%CC%81%20a%CC%80%20l'IA/Mission/Frontend/OC-P10-Abricot/src/app/dashboard/page.jsx"],"sourcesContent":["function dashboard() {\n  return (\n    <div className=\"flex flex-col flex-1 items-center justify-center\">\n      <main className=\"flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 sm:items-start\">\n        <h1 className=\"max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black\">\n          Dashboard\n        </h1>\n      </main>\n    </div>\n  );\n}\n\nexport default dashboard;\n"],"names":["dashboard","className"],"mappings":";;;;;;AAAA,SAASA;IACP,qBACE,8OAAC;QAAIC,WAAU;kBACb,cAAA,8OAAC;YAAKA,WAAU;sBACd,cAAA,8OAAC;gBAAGA,WAAU;0BAAuE;;;;;;;;;;;;;;;;AAM7F;uCAEeD"}},
+    {"offset": {"line": 37, "column": 0}, "map": {"version":3,"sources":["file:///Users/aurelie/Documents/Formation%20De%CC%81veloppeur%20JS%20React%20OC/Projets/10.%20De%CC%81veloppez%20un%20SaaS%20de%20gestion%20de%20ta%CC%82ches%20booste%CC%81%20a%CC%80%20l'IA/Mission/Frontend/OC-P10-Abricot/src/app/favicon.ico.mjs%20(structured%20image%20object)"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 48, height: 48 }\n"],"names":["src","width","height"],"mappings":";;;;AAAA;;uCACe;IAAEA,KAAAA,0IAAG;IAAEC,OAAO;IAAIC,QAAQ;AAAG"}}]
+}

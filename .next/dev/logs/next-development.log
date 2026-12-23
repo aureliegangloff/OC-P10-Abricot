@@ -1,1 +1,15 @@
-{"timestamp":"00:00:00.704","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:00.798","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:01:23.807","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/projets/page\""}
+{"timestamp":"00:01:23.810","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/projets/page\""}
+{"timestamp":"00:01:24.021","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/projets/page\""}
+{"timestamp":"00:01:24.026","source":"Server","level":"ERROR","message":"⨯ Error: The default export is not a React Component in \"/projets/page\""}
+{"timestamp":"00:01:24.497","source":"Browser","level":"ERROR","message":"Uncaught Error: The default export is not a React Component in \"/projets/page\""}
+{"timestamp":"00:01:24.497","source":"Server","level":"ERROR","message":"[browser] \"\\u001b[31mUncaught Error: The default export is not a React Component in \\\"/projets/page\\\"\\u001b[39m\""}
+{"timestamp":"00:01:50.895","source":"Server","level":"LOG","message":"✓ Compiled in 9ms"}
+{"timestamp":"00:01:51.029","source":"Browser","level":"WARN","message":"Image with src \"/logo-orange.svg\" was detected as the Largest Contentful Paint (LCP). Please add the `loading=\"eager\"` property if this image is above the fold.\nRead more: https://nextjs.org/docs/app/api-reference/components/image#loading"}
+{"timestamp":"00:01:51.040","source":"Server","level":"WARN","message":"[browser] \"\\u001b[33mImage with src \\\"/logo-orange.svg\\\" was detected as the Largest Contentful Paint (LCP). Please add the `loading=\\\"eager\\\"` property if this image is above the fold.\\nRead more: https://nextjs.org/docs/app/api-reference/components/image#loading\\u001b[39m\""}
+{"timestamp":"00:02:02.404","source":"Browser","level":"WARN","message":"Image with src \"/logo-orange.svg\" was detected as the Largest Contentful Paint (LCP). Please add the `loading=\"eager\"` property if this image is above the fold.\nRead more: https://nextjs.org/docs/app/api-reference/components/image#loading"}
+{"timestamp":"00:02:02.404","source":"Server","level":"WARN","message":"[browser] \"\\u001b[33mImage with src \\\"/logo-orange.svg\\\" was detected as the Largest Contentful Paint (LCP). Please add the `loading=\\\"eager\\\"` property if this image is above the fold.\\nRead more: https://nextjs.org/docs/app/api-reference/components/image#loading\\u001b[39m\""}
+{"timestamp":"00:02:13.945","source":"Server","level":"LOG","message":"✓ Compiled in 7ms"}
+{"timestamp":"00:07:09.326","source":"Server","level":"LOG","message":"✓ Compiled in 18ms"}
+{"timestamp":"00:27:22.159","source":"Server","level":"LOG","message":"✓ Compiled in 74ms"}

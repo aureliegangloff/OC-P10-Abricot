@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/app/favicon.ico.mjs%20%28structured%20image%20object%29"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 48, height: 48 }\n"],"names":["src","width","height"],"mappings":"MACe,CAAEA,IADjB,AACiBA,EADjB,CAAA,CAAA,OACiBA,OAAG,CAAEC,MAAO,GAAIC,OAAQ,EAAG"}},
+    {"offset": {"line": 0, "column": 110}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 134}, "map": {"version":3,"sources":["../../../../src/app/projets/page.jsx"],"sourcesContent":["function Projets() {\n  return (\n    <div className=\"flex flex-col flex-1 items-center justify-center\">\n      <main className=\"flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 sm:items-start\">\n        <h1 className=\"max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black\">\n          Projets\n        </h1>\n      </main>\n    </div>\n  );\n}\n\nexport default Projets;\n"],"names":["Projets","className"],"mappings":"iCAAA,SAASA,EACP,MACE,CAAA,EAAA,EAAA,GAAA,EAAC,MAAA,CAAIC,UAAU,4DACb,CAAA,EAAA,EAAA,GAAA,EAAC,OAAA,CAAKA,UAAU,yGACd,CAAA,EAAA,EAAA,GAAA,EAAC,KAAA,CAAGA,UAAU,gFAAuE,eAM7F"}},
+    {"offset": {"line": 0, "column": 529}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 536}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 680}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 687}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 786}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 793}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 821}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

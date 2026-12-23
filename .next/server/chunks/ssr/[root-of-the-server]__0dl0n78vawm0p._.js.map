@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/components/Dashboard.jsx","../../../../src/app/dashboard/page.jsx"],"sourcesContent":["function Dashboard({ user, onLogout }) {\n  return (\n    <section className=\"flex w-full max-w-3xl flex-col gap-6 px-8 py-16\">\n      <div>\n        <p className=\"text-sm text-zinc-500\">Bienvenue</p>\n        <h1 className=\"text-3xl font-semibold\">\n          Dashboard{user?.name ? ` — ${user.name}` : \"\"}\n        </h1>\n      </div>\n\n      {onLogout && (\n        <button\n          type=\"button\"\n          onClick={onLogout}\n          className=\"w-fit rounded-md border border-zinc-300 px-4 py-2 text-sm hover:bg-zinc-100\"\n        >\n          Se déconnecter\n        </button>\n      )}\n    </section>\n  );\n}\n\nexport default Dashboard;\n","import Dashboard from \"../../components/Dashboard\";\n\nfunction dashboard() {\n  return <Dashboard />;\n}\n\nexport default dashboard;\n"],"names":["Dashboard","user","onLogout","className","name","type","onClick"],"mappings":"sBAAA,SAAmB,AAAVA,MAAYC,CAAI,UAAEC,CAAQ,CAAE,EACnC,CAsBaF,KArBX,CAAA,EAAA,EAAA,IAAA,EAAC,UAAA,CAAQG,UAAU,4DACjB,CAAA,EAAA,EAAA,IAAA,EAAC,MAAA,WACC,CAAA,EAAA,EAAA,GAAA,EAAC,IAAA,CAAEA,UAAU,iCAAwB,cACrC,CAAA,EAAA,EAAA,IAAA,EAAC,KAAA,CAAGA,UAAU,mCAAyB,YAC3BF,GAAMG,KAAO,CAAC,GAAG,EAAEH,EAAKG,IAAI,CAAA,CAAE,CAAG,SAI9CF,GACC,CAAA,EAAA,EAAA,GAAA,EAAC,SAAA,CACCG,KAAK,SACLC,QAASJ,EACTC,UAAU,uFACX,qBAMT,mBCnBA,SAAS,EACP,MAAO,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,CAAA,EACV"}},
+    {"offset": {"line": 0, "column": 621}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 645}, "map": {"version":3,"sources":["../../../../src/app/favicon.ico.mjs%20%28structured%20image%20object%29"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 48, height: 48 }\n"],"names":["src","width","height"],"mappings":"MACe,CAAEA,IADjB,AACiBA,EADjB,CAAA,CAAA,OACiBA,OAAG,CAAEC,MAAO,GAAIC,OAAQ,EAAG"}},
+    {"offset": {"line": 0, "column": 716}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 723}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 867}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 874}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 902}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 909}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 1008}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

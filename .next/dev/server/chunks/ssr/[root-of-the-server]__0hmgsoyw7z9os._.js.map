@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///Users/aurelie/Documents/Formation%20De%CC%81veloppeur%20JS%20React%20OC/Projets/10.%20De%CC%81veloppez%20un%20SaaS%20de%20gestion%20de%20ta%CC%82ches%20booste%CC%81%20a%CC%80%20l'IA/Mission/Frontend/OC-P10-Abricot/src/app/favicon.ico.mjs%20(structured%20image%20object)"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 48, height: 48 }\n"],"names":["src","width","height"],"mappings":";;;;AAAA;;uCACe;IAAEA,KAAAA,0IAAG;IAAEC,OAAO;IAAIC,QAAQ;AAAG"}}]
+}
